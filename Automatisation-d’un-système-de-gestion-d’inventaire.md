@@ -7,8 +7,8 @@ Bienvenue sur le wiki du projet de gestion d'inventaire. Ce projet permet de :
 
 ## Contenu du Wiki
 - [Fonctionnalités du Programme](https://github.com/mm-elmazani/Script-Perso-Automatisation-d-un-syst-me-de-gestion-d-inventaire/wiki/Automatisation-d%E2%80%99un-syst%C3%A8me-de-gestion-d%E2%80%99inventaire#fonctionnalit%C3%A9s-du-programme)
-- [Rapport sur l'utilisation des outils d'IA](./Rapport-AI)
-- [Vidéo de démonstration](./Video-Demonstration)
+- [Rapport sur l'utilisation des outils d'IA](https://github.com/mm-elmazani/Script-Perso-Automatisation-d-un-syst-me-de-gestion-d-inventaire/wiki/Automatisation-d%E2%80%99un-syst%C3%A8me-de-gestion-d%E2%80%99inventaire#rapport-sur-lutilisation-des-outils-dia)
+- [Vidéo de démonstration](https://github.com/mm-elmazani/Script-Perso-Automatisation-d-un-syst-me-de-gestion-d-inventaire/wiki/Automatisation-d%E2%80%99un-syst%C3%A8me-de-gestion-d%E2%80%99inventaire#vid%C3%A9o-de-d%C3%A9monstration)
 
 # Fonctionnalités du Programme
 
