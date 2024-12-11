@@ -6,7 +6,7 @@ Bienvenue sur le wiki du projet de gestion d'inventaire. Ce projet permet de :
 - Générer des rapports consolidés au format CSV.
 
 ## Contenu du Wiki
-- [Fonctionnalités du Programme](./Fonctionnalités)
+- [Fonctionnalités du Programme](https://github.com/mm-elmazani/Script-Perso-Automatisation-d-un-syst-me-de-gestion-d-inventaire/wiki/Automatisation-d%E2%80%99un-syst%C3%A8me-de-gestion-d%E2%80%99inventaire/_edit#fonctionnalit%C3%A9s-du-programme)
 - [Rapport sur l'utilisation des outils d'IA](./Rapport-AI)
 - [Vidéo de démonstration](./Video-Demonstration)
 
