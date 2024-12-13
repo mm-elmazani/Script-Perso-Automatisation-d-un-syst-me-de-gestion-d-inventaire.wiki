@@ -38,19 +38,17 @@ Bienvenue sur le wiki du projet de gestion d'inventaire. Ce projet permet de :
 
 ## Outils utilisés
 ### ChatGPT
-- **Objectif** : Générer du code Python pour les fonctionnalités principales, proposer des corrections et des optimisations.
-- **Usage** : Génération des modules `consolidation.py`, `recherche.py`, et `generation_rapport.py`, ainsi que des fichiers de test.
+- **Objectif** : Proposer des corrections et des optimisations de certaines parties du travail.
+- **Usage** : Correction complètes et optimisation des modules `consolidation.py`, `recherche.py`, et `generation_rapport.py`, ainsi que des fichiers de test.
 - **Résultats** :
-  - 80% du code a été produit directement par ChatGPT.
   - Corrections apportées pour s'assurer de la conformité avec les attentes du devoir.
 
-### GitHub Copilot
-- **Objectif** : Suggestions automatiques pour compléter le code manuellement écrit.
-- **Usage** : Utilisé principalement pour les ajustements et la documentation (comme le fichier README).
+### GitHub Copilot 
+- **Usage** : Utilisé principalement pour la documentation (comme le fichier README).
 
 ## Expérience
 - **Ce qui a bien marché** :
-  - ChatGPT a permis de générer rapidement des fonctions prêtes à l'emploi.
+  - ChatGPT a permis de corriger et optimiser rapidement des fonctions prêtes à l'emploi.
   - L'intégration des tests avec ChatGPT a permis de trouver des bugs avant la soumission.
 - **Ce qui a moins bien marché** :
   - Certains fichiers générés par ChatGPT nécessitaient des ajustements (chemins, formats, etc.).
