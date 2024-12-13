@@ -65,5 +65,5 @@ Une courte vidéo (~2 minutes) montrant :
 - La consolidation des fichiers CSV.
 - Une recherche dans l'inventaire.
 - La génération d'un rapport consolidé.
-
-[Regarder la vidéo ici](https://www.youtube.com/example)
+- l'exécution des tests unitaires 
+[Regarder la vidéo ici](https://youtu.be/PwUI5zqFsjw)
